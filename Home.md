@@ -12,3 +12,6 @@ Hello, my name is Ahmad.
 <img src="https://ichef.bbci.co.uk/news/660/cpsprodpb/F54B/production/_103159726_gettyimages-157580766.jpg">
   </bddy>
 </html>
+body {
+  color: red;
+}
